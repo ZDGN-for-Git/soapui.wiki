@@ -1,6 +1,7 @@
 Script Groovy issu du projet SoapUI de Démo
 
-`*Licensed under the Apache License, Version 2.0 (the "License");
+```java
+*Licensed under the Apache License, Version 2.0 (the "License");
 *you may not use this file except in compliance with the License.
 *You may obtain a copy of the License at
 *
@@ -597,4 +598,5 @@ def createExecutorFile(String projectName) {
 		BufferedWriter writer = Files.newBufferedWriter(path, StandardCharsets.UTF_8)
 		writer.append(executor)
 		writer.flush()
-	}`
+	}
+```
