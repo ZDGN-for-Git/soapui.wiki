@@ -6,4 +6,4 @@
 
 ***
 
-Extraction du script de [[TearDown de la TestSuite|internal-ref]]
+Extraction du script de [[TearDown de la TestSuite|TestSuite TearDown Script]]
