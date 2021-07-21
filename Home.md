@@ -1,8 +1,8 @@
 # Welcome to the soapui wiki!
 
 
-* **Build**: mvn clean install -Dmaven.test.skip=true
-* **Run**: mvn exec:java
+Ce projet a pour but l'intégration du framework Allure Report dans la version freeware de SoapUI (version 5.6.0).
+L'utilisateur aura a charge de récupérer et de déployer la partie _command line_ de l'outil.
 
 ***
 
