@@ -6,5 +6,6 @@ Ce projet a pour but l'intégration du framework Allure Report dans la version f
 L'utilisateur aura a charge de récupérer et de déployer la partie _command line_ de l'outil.
 
 ***
+Commandes [[Maven|Maven]]
 
 Extraction du script de [[TearDown de la TestSuite|TestSuite TearDown Script]]
